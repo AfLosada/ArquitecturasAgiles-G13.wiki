@@ -1,5 +1,3 @@
-# Historia de Usuario HU46 - Listar Movimientos con Categorías y Descripción
-
 | **Descripción** | Como usuario, al ingresar a la vista de consultar movimientos, quiero ver los campos de categoría y descripción en las tablas de ingresos y egresos para poder identificar de manera rápida la categoría y descripción de cada movimiento. |
 | --- | --- |
 | **Criterios de Aceptación** | 1. Los campos categoría y descripción deben ser visibles tanto en la tabla de ingresos como en la de egresos. |
